@@ -1,0 +1,602 @@
+[
+    {
+        "company": "Will-Hansen",
+        "position": "Nurse",
+        "status": "interview",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-08-08T23:10:56Z"
+    },
+    {
+        "company": "Lind-Durgan",
+        "position": "Editor",
+        "status": "interview",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2024-11-20T05:47:55Z"
+    },
+    {
+        "company": "Becker-Kuhlman",
+        "position": "VP Sales",
+        "status": "interview",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-02-06T07:55:31Z"
+    },
+    {
+        "company": "Lind LLC",
+        "position": "Paralegal",
+        "status": "declined",
+        "jobType": "part-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-04-24T03:53:47Z"
+    },
+    {
+        "company": "Vandervort, Berge and Funk",
+        "position": "GIS Technical Architect",
+        "status": "interview",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-01-22T14:48:52Z"
+    },
+    {
+        "company": "Schmidt Inc",
+        "position": "Senior Financial Analyst",
+        "status": "pending",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-07-06T22:01:59Z"
+    },
+    {
+        "company": "Keebler LLC",
+        "position": "Senior Developer",
+        "status": "pending",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-06-30T03:02:01Z"
+    },
+    {
+        "company": "Heathcote LLC",
+        "position": "Mechanical Systems Engineer",
+        "status": "interview",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-05-20T10:44:44Z"
+    },
+    {
+        "company": "Pollich Group",
+        "position": "Senior Financial Analyst",
+        "status": "declined",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-10-02T14:22:40Z"
+    },
+    {
+        "company": "Legros Inc",
+        "position": "Compensation Analyst",
+        "status": "pending",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-07-13T17:48:09Z"
+    },
+    {
+        "company": "Mann, Grady and MacGyver",
+        "position": "Geologist IV",
+        "status": "declined",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-08-16T18:30:38Z"
+    },
+    {
+        "company": "Champlin LLC",
+        "position": "Nuclear Power Engineer",
+        "status": "declined",
+        "jobType": "part-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2024-11-03T11:35:57Z"
+    },
+    {
+        "company": "Carter and Sons",
+        "position": "Systems Administrator III",
+        "status": "interview",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2024-11-14T15:22:27Z"
+    },
+    {
+        "company": "Grant Group",
+        "position": "Human Resources Manager",
+        "status": "pending",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-06-21T11:18:22Z"
+    },
+    {
+        "company": "Kshlerin-Miller",
+        "position": "Quality Engineer",
+        "status": "declined",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-08-08T04:55:45Z"
+    },
+    {
+        "company": "Bednar-Prosacco",
+        "position": "Paralegal",
+        "status": "declined",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2024-12-14T18:30:41Z"
+    },
+    {
+        "company": "Jerde, Waters and Beer",
+        "position": "Database Administrator I",
+        "status": "declined",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-08-17T18:47:10Z"
+    },
+    {
+        "company": "Farrell-Rice",
+        "position": "Chemical Engineer",
+        "status": "declined",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-01-21T07:44:07Z"
+    },
+    {
+        "company": "Russel, Wehner and Leannon",
+        "position": "Desktop Support Technician",
+        "status": "declined",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-06-18T16:51:25Z"
+    },
+    {
+        "company": "Volkman-Adams",
+        "position": "Nurse Practicioner",
+        "status": "pending",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-07-04T18:35:16Z"
+    },
+    {
+        "company": "Bashirian Inc",
+        "position": "Database Administrator II",
+        "status": "declined",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-06-28T23:05:41Z"
+    },
+    {
+        "company": "Waters-Bradtke",
+        "position": "Staff Scientist",
+        "status": "declined",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-04-24T12:04:49Z"
+    },
+    {
+        "company": "Fritsch-Stokes",
+        "position": "Human Resources Assistant II",
+        "status": "interview",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-07-31T08:24:01Z"
+    },
+    {
+        "company": "Moore-Kuphal",
+        "position": "Executive Secretary",
+        "status": "declined",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2024-10-24T11:08:03Z"
+    },
+    {
+        "company": "Feeney Group",
+        "position": "Health Coach IV",
+        "status": "declined",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-02-11T09:10:02Z"
+    },
+    {
+        "company": "Durgan-O'Reilly",
+        "position": "Analog Circuit Design manager",
+        "status": "pending",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-04-06T20:21:18Z"
+    },
+    {
+        "company": "Friesen-Hammes",
+        "position": "Senior Editor",
+        "status": "declined",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2024-12-07T00:41:53Z"
+    },
+    {
+        "company": "Pollich Inc",
+        "position": "Health Coach I",
+        "status": "declined",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2024-10-29T06:08:32Z"
+    },
+    {
+        "company": "Mitchell, Bruen and Legros",
+        "position": "Information Systems Manager",
+        "status": "declined",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-03-18T02:27:17Z"
+    },
+    {
+        "company": "Armstrong-Pollich",
+        "position": "Developer I",
+        "status": "interview",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-02-15T19:41:39Z"
+    },
+    {
+        "company": "Schmitt, Ullrich and Metz",
+        "position": "Environmental Specialist",
+        "status": "declined",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-07-24T21:34:19Z"
+    },
+    {
+        "company": "Gutkowski, Murazik and Swift",
+        "position": "Geological Engineer",
+        "status": "declined",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-04-16T13:40:11Z"
+    },
+    {
+        "company": "Leuschke Inc",
+        "position": "Physical Therapy Assistant",
+        "status": "interview",
+        "jobType": "part-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-09-06T16:48:39Z"
+    },
+    {
+        "company": "Volkman-Mosciski",
+        "position": "Statistician IV",
+        "status": "interview",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-01-21T07:07:19Z"
+    },
+    {
+        "company": "Walker and Sons",
+        "position": "Senior Cost Accountant",
+        "status": "pending",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-05-02T11:30:12Z"
+    },
+    {
+        "company": "Huels-King",
+        "position": "Marketing Assistant",
+        "status": "pending",
+        "jobType": "part-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2024-11-13T05:50:26Z"
+    },
+    {
+        "company": "Russel Group",
+        "position": "Sales Representative",
+        "status": "pending",
+        "jobType": "part-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-01-08T12:29:35Z"
+    },
+    {
+        "company": "Kihn Inc",
+        "position": "VP Product Management",
+        "status": "pending",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-07-15T22:33:16Z"
+    },
+    {
+        "company": "Little-O'Keefe",
+        "position": "Programmer Analyst II",
+        "status": "pending",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-09-21T18:37:01Z"
+    },
+    {
+        "company": "Rippin, Botsford and Steuber",
+        "position": "Senior Cost Accountant",
+        "status": "pending",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-01-07T14:09:02Z"
+    },
+    {
+        "company": "Hand, Little and Leuschke",
+        "position": "Internal Auditor",
+        "status": "declined",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-04-25T01:10:19Z"
+    },
+    {
+        "company": "Bode Group",
+        "position": "Product Engineer",
+        "status": "pending",
+        "jobType": "part-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-03-07T05:37:30Z"
+    },
+    {
+        "company": "Prohaska-Emard",
+        "position": "Internal Auditor",
+        "status": "interview",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-03-06T03:09:03Z"
+    },
+    {
+        "company": "Kiehn-Nienow",
+        "position": "Automation Specialist II",
+        "status": "declined",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-09-16T21:28:04Z"
+    },
+    {
+        "company": "Stracke and Sons",
+        "position": "Editor",
+        "status": "declined",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-09-16T05:18:46Z"
+    },
+    {
+        "company": "Skiles-Kshlerin",
+        "position": "Research Assistant I",
+        "status": "interview",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2024-11-11T23:31:30Z"
+    },
+    {
+        "company": "Howell Inc",
+        "position": "Nurse Practicioner",
+        "status": "pending",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-08-30T17:36:54Z"
+    },
+    {
+        "company": "Grady, Luettgen and Schmeler",
+        "position": "Structural Engineer",
+        "status": "pending",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2024-10-15T16:01:04Z"
+    },
+    {
+        "company": "Brakus-Kling",
+        "position": "Operator",
+        "status": "pending",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-08-31T16:45:46Z"
+    },
+    {
+        "company": "Wilkinson and Sons",
+        "position": "GIS Technical Architect",
+        "status": "declined",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-08-31T07:31:11Z"
+    },
+    {
+        "company": "Carter-Collins",
+        "position": "Assistant Professor",
+        "status": "declined",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-02-10T06:07:26Z"
+    },
+    {
+        "company": "Kilback-Schmidt",
+        "position": "Assistant Manager",
+        "status": "interview",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-09-15T21:06:24Z"
+    },
+    {
+        "company": "Rowe, Green and Hickle",
+        "position": "Tax Accountant",
+        "status": "interview",
+        "jobType": "part-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-10-11T17:20:43Z"
+    },
+    {
+        "company": "Trantow, Roob and Labadie",
+        "position": "Nurse Practicioner",
+        "status": "declined",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2024-10-14T06:56:03Z"
+    },
+    {
+        "company": "Bechtelar-Corkery",
+        "position": "VP Marketing",
+        "status": "declined",
+        "jobType": "part-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-04-29T15:43:10Z"
+    },
+    {
+        "company": "Bergnaum-Turner",
+        "position": "Software Engineer III",
+        "status": "declined",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-05-16T01:01:19Z"
+    },
+    {
+        "company": "Conn and Sons",
+        "position": "Human Resources Manager",
+        "status": "interview",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-10-03T02:41:03Z"
+    },
+    {
+        "company": "Batz-Streich",
+        "position": "Physical Therapy Assistant",
+        "status": "declined",
+        "jobType": "part-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-04-19T08:49:43Z"
+    },
+    {
+        "company": "Rutherford and Sons",
+        "position": "Staff Accountant III",
+        "status": "declined",
+        "jobType": "part-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-09-06T19:13:09Z"
+    },
+    {
+        "company": "Torp, Rempel and Koelpin",
+        "position": "Help Desk Operator",
+        "status": "declined",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-02-12T03:59:21Z"
+    },
+    {
+        "company": "Hilpert-Koch",
+        "position": "Senior Cost Accountant",
+        "status": "declined",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-01-17T21:25:41Z"
+    },
+    {
+        "company": "Rowe-Gibson",
+        "position": "Geologist II",
+        "status": "pending",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2024-12-09T06:54:41Z"
+    },
+    {
+        "company": "Rutherford Group",
+        "position": "Sales Representative",
+        "status": "declined",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-08-08T04:41:39Z"
+    },
+    {
+        "company": "Lockman-Grimes",
+        "position": "Quality Control Specialist",
+        "status": "interview",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2024-12-09T05:11:54Z"
+    },
+    {
+        "company": "Rau LLC",
+        "position": "Senior Sales Associate",
+        "status": "pending",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-04-06T20:40:59Z"
+    },
+    {
+        "company": "Bernhard-Wunsch",
+        "position": "Teacher",
+        "status": "interview",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-04-05T16:43:57Z"
+    },
+    {
+        "company": "Leffler-Gusikowski",
+        "position": "Design Engineer",
+        "status": "declined",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-01-09T03:20:07Z"
+    },
+    {
+        "company": "Strosin, Tremblay and Kub",
+        "position": "Civil Engineer",
+        "status": "pending",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-03-11T16:31:45Z"
+    },
+    {
+        "company": "Morar, Gislason and Kemmer",
+        "position": "Structural Engineer",
+        "status": "pending",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-01-08T13:11:17Z"
+    },
+    {
+        "company": "Russel, Thiel and Corwin",
+        "position": "Financial Advisor",
+        "status": "declined",
+        "jobType": "part-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-06-25T01:01:53Z"
+    },
+    {
+        "company": "Osinski-Beer",
+        "position": "Account Executive",
+        "status": "declined",
+        "jobType": "internship",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-07-05T14:20:04Z"
+    },
+    {
+        "company": "Kunde-Carter",
+        "position": "Recruiting Manager",
+        "status": "interview",
+        "jobType": "full-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-09-14T12:35:51Z"
+    },
+    {
+        "company": "Harvey Group",
+        "position": "GIS Technical Architect",
+        "status": "interview",
+        "jobType": "remote",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-01-21T19:36:00Z"
+    },
+    {
+        "company": "Cassin-Hettinger",
+        "position": "Graphic Designer",
+        "status": "declined",
+        "jobType": "part-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2024-12-02T10:20:02Z"
+    },
+    {
+        "company": "Wehner-Bruen",
+        "position": "Operator",
+        "status": "pending",
+        "jobType": "part-time",
+        "createdBy": "68ed585ecd63d4e41c251618",
+        "createdAt": "2025-03-09T00:45:06Z"
+    }
+]
